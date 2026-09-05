@@ -1,6 +1,6 @@
-                                                               MODULE 1
+ # MODULE 1
 
-                                                      INTRODUCTION TO INFORMATION SECURITY
+#INTRODUCTION TO INFORMATION SECURITY
  TYPES OF HACKERS:
 
 1.White Hat Hackers:
@@ -18,7 +18,7 @@
                           supported by government to perform cyber activities. protect government system.
 
 
-                                                          CIA TRIAD
+                                                         ##  CIA TRIAD
 CONFIDENTIALITY:SECRET
                       only approves users can use 
     {ipo nambaha friend keta nambi tharo avanga adha missuse panna matanga )
@@ -27,15 +27,15 @@ INTEGRITY-CONSISTENCY
                     student data & staff data can be seen , but cannot be modified or update 
 AVAILABILITY -ACCEVIBLE BY EVERYONE. ex- online banking system
 
-                                                     CYBERSECURITY CONCEPTS
+                                                    ##  CYBERSECURITY CONCEPTS
 THREAT- posibility that may happen 
 VULNERABILITY-therinjo apdiye viduvedhu 
 RISK-apiiye vitadhu naala vara causes
 EXPLOIT- epid seri ponuradhu  
-                                                   MALWARE (MALCIOUS SOFT WARE)
+                                                   ### MALWARE (MALCIOUS SOFT WARE)
 VIRUS- they try to implement virus&take our credentaials 
 WORM- IT AUTOMATICALLY SPREADS ITSEFE 
-                                                  COMMONS GOALS OF MALUEARE 
+                                                 ###  COMMONS GOALS OF MALUEARE 
 * steal cenuitive data 
 * damage or deleted data
 *spy on users 
@@ -49,7 +49,7 @@ BOTNET-distribuited denial of services controlled remotely by an attacker(multip
 FILE MALWARE-epo oru file download pana atleast 1kb aacho irukano but 0kb irundha adhu kandipa file malware
                                                   
 
-                                                   ETHICAL HACKING LIFECYCLE
+                                                   # ETHICAL HACKING LIFECYCLE
 1.INFORMATION GATHERING
 2.SCANNING
 3.ENUMERATION
@@ -105,7 +105,7 @@ REPORT INCLUDES:Vulnerability name,impact,evidence,recommended solution
 EX:Reporting an SQL injection vulnerability & suggesting input validation
 
 
-                                                                       PHISHING
+                                                                      ##  PHISHING
 
 Psychological manipulation-avanga thundi vitu panuradhu ela data vum collect pani use panuradhu 
 TYPES: BULK EMAIL:Vera vera name iruko but same msg dha 
@@ -123,20 +123,20 @@ TYPOSQUALTING (ULR HIJACKING):Name different aago but same website dha polanu na
 HOMOGRAPH ATTACK: Latin alphabets vechi fake a domain create panuradhu 
 
 
-                                                         ADVERSARY IN THE MIDDLE 
+                                                         # ADVERSARY IN THE MIDDLE 
 
 SESSION HIJACKING TECHNIQUES : If allows 2factor authentication &destroys.
                                If is the most dangerous phishing.
 
 
-                                                          TECHNICAL PREVENTION CONTROL
+                                                          # TECHNICAL PREVENTION CONTROL
 
 EMAIL AUTHETICATION PROTOCOLS : Email verify pana anupuvanga SPF,DKM,DMARC IMPLEMENTATION 
 SECURE EMAIL GATEWAYS:Automatic ahh nala msg matto filtter aago 
 F1DO2 HARDWARE AUTHHENTICATION : Physical security key use pana phishing resist panalam.
 
 
-                                                              USER AWARNESS REQIREMENTS
+                                                             #  USER AWARNESS REQIREMENTS
 
 Verify sender identify,inspect URL carefully,enable security features.
 
