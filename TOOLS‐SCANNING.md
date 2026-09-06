@@ -1,3 +1,4 @@
+# to find the meaning of something give whatis in linux [eg: whatis nmap]
 # Nmap-Network maper
 It is used to scan
 Go to linux: 
@@ -9,4 +10,27 @@ Go to linux:
 6.nmap -oN result.txt ip [oN - only for text file] [indha ip address la eruka info txt file ah save airko]
 7.nmap -oX result.txt ip [oX - only for xml file] [indha ip address la eruka info txt file ah save airko]
 8.nmap -sS --T[0-5] ip [T5 varaiko podalam,T-time] [if it is not comming give T1 or anything]
-# nmap
+# Zenmap
+To access Zenmap:
+sudo apt update
+sudo apt upgrade
+sudo apt install zenmap
+then type in terminal as : zenmap -> target (198.168.0.1) -> select scan in the drop down list
+# NetDiscover - to find ip and MAC address
+sudo apt update
+sudo apt upgrade or sudo apt upgrade && sudo apt install netdiscover
+sudo apt install netdiscover
+
+1.sudo netdiscover -r 192.168.0.1/24 
+2.sudo netdiscover -r 192.168.0.1-150 -> mela 24 iruku subnet ha, ipo 1-150 poduro, idhula iruka info mato kidaiko
+3.sudo netdiscover -i wlan0 -r 10.0.0.0/24 -> to give multiple cables like ethernet, usb cabels
+4.sudo netdiscover -r 192.168.0.1/24 -f -> f - to give faster result
+5.sudo netdiscover -r 192.168.0.1/24 -s results -> to save output file
+# AMASS SCAN - It is an open source
+sudo apt install amass
+
+1.amass enum -passive -d meesho.com -> used to give subdomain [d - specifically this domain]
+2.To delete unwanted path give : amass enum -active -d -example.com -brute -w /path/to worldlist.txt
+# MASSCAN
+
+
