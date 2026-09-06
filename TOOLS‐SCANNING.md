@@ -32,5 +32,13 @@ sudo apt install amass
 1.amass enum -passive -d meesho.com -> used to give subdomain [d - specifically this domain]
 2.To delete unwanted path give : amass enum -active -d -example.com -brute -w /path/to worldlist.txt
 # MASSCAN
+sudo apt-get install masscan
+
+1.sudo masscan --regress [for registration]
+2.sudo masscan -p 80 192.168.29.164 [opening specific port]
+3.sudo masscan -p 80,443 192.168.29.164 [to find 2 ports]
+4. To scan multiple ports use --ports:
+   sudo masscan --ports 1-1024 192.168.29.56 [will show how many ports are stored between them]
+
 
 
