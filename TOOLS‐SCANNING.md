@@ -64,7 +64,31 @@ FIREFOX la -> testfire.net la sign in pani username & password kudukano
 
 minimize pani paatha nambha panadhu capture agirko
 
-# NETCAT
+# NETCAT[nc] - Port scanning tool
+ PACKET & PORTS-> yedhu open la irukunu paaka
+Version Scanning : nc -v 192.168.29.34 80 -> specific port openla iruka nu paaka
+Listening : nc -vnp 4444 if error comes give nc -lvnp 4444
+To check if it is opened : nc -v testfire.net 80,443 [80 will open]
+                           nc -v testfire.net 443  [443 will open]
+# HYDRA - STEALS LOGIN & PASSWORD CREDENTIALS
+TO see whether the port is open or not : 
+1.cat /proc/sys/net/ipv4/ip_forward
+2.echo > 1 /proc/sys/net/ipv4/ip_forward
+3.wireshark & then eth0
+4.sudo ettercap -G -> etter cap will open , adhukula tick iruko adha click panano
+5.nano user.txt then nano pass.txt
+6.in ettercap:
+host -> scan for host -> host list
+target -> current targets
+ARP Poisoining ->sniff
+
+Go to Terminal:
+hydra -L user.txt -P pass.txt 192.168.29.1 ftp ->targets la ena ip kuduthomo andha ip dha tharano
+L->Listening
+P->finding Password
+                                         
+                   
+                           
 
 
 
