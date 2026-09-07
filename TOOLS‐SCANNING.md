@@ -39,6 +39,33 @@ sudo apt-get install masscan
 3.sudo masscan -p 80,443 192.168.29.164 [to find 2 ports]
 4. To scan multiple ports use --ports:
    sudo masscan --ports 1-1024 192.168.29.56 [will show how many ports are stored between them]
+# NIKTO - VULNERABLE SCANNER
+nikto -h [to seek help]
+nikto -H [to find host]
+**VULNERABLE WEBSITE : https://testfire.net or vulnweb**
+# PING
+ping - checks whether the ip address is active or not
+sudo hping3 - checks the TCP & IP packets to the network host
+# TCPDUMP
+1.sudo tcpdump -i eth0 [eth0 - enalam background la odudho , enalam connect aagirkunu kamiko]
+2.tcpdump -D [Displays all under tcp dump]
+3.sudo tcpdump -i eth0 port 80 -> for seeking particular ports
+4.sudo tcpdump -i eth0 -A -v ->allows with the interface
+# WIRE SHARK - Shows what is going on in background
+red box - used to stop 
+**To Run WIRESHARK:**
+wireshark then eth0
+
+We have filter below the red box , in that: give
+http.request.method=="GET"   -> SPECIFIC HTTP PACKETS
+http.request.method=="POST"  -> CAN FIND PASSWORDS
+THEN GIVE -> WHICH IS BESIDE
+FIREFOX la -> testfire.net la sign in pani username & password kudukano
+
+minimize pani paatha nambha panadhu capture agirko
+
+# NETCAT
+
 
 
 
