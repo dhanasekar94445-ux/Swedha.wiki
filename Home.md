@@ -5,7 +5,7 @@
 
 1.White Hat Hackers:
                    The person who had learnt totally about ethical security. They are professionals. They work legally & use their skill for protection.
-2.Bblack Hat Hackers:
+2.Black Hat Hackers:
                   The person who missuse & steal information, damage system. They do illegal activities.
 3.Grey Hat Hackers:
                  They are between white and black hat hackers. But they're not always harmful.
