@@ -1,4 +1,4 @@
-# to find the meaning of something give whatis in linux [eg: whatis nmap]
+# to find the meaning o# f something give whatis in linux [eg: whatis nmap]
 # Nmap-Network maper
 It is used to scan
 Go to linux: 
@@ -85,9 +85,18 @@ ARP Poisoining ->sniff
 Go to Terminal:
 hydra -L user.txt -P pass.txt 192.168.29.1 ftp ->targets la ena ip kuduthomo andha ip dha tharano
 L->Listening
-P->finding Password
-                                         
-                   
+P->finding Password                   
+# OpenVas - Open Vulnerability Assesment Tool
+sudo apt update
+sudo apt install gvm -y
+sudo gvm-setup
+sudo gvm-check-setup
+sudo gvm-start
+sudo gvm-stop
+sudo gvm-start ->ip address starting liye kamiko->copy the ip , paste in firefox http://127.0.0.1:9392
+
+sudo runuser -v-gvm -gvmd --create-user=Smile --password='swedha'  [any usrname & pass]
+ Administrator->feedstatus->All the status should  be in current                 
                            
 
 
