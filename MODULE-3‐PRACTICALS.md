@@ -40,6 +40,27 @@ exiftool test.jpeg [saved image name]
 exiftool -Artist="watermelon star" test.jpeg
 exiftool test.jpeg
 exiftool -Owner="Swe" test.jpeg
+# CERTUTIL - Windows command line prompt
+MAIN PURPOSE:It manages security certificates
+
+**CREATE**
+New Folder , inside Folder create a File, inside a File create a Text Document (IN DOWNLOADS)
+**IN COMMAND PROMPT**
+dir
+cd documents
+dir
+cd foldername
+
+certutil -hashfile hash.txt MD5
+notepad hash.txt
+certutil -hashfile hash.txt MD5
+certutil -hashfile hash.txt SHA256
+certutil -hashfile hash.txt SHA512
+
+# CYBERCHEF
+open cyberchef in chrome 
+
+
 
  
 
