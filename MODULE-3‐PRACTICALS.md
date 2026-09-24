@@ -59,6 +59,43 @@ certutil -hashfile hash.txt SHA512
 
 # CYBERCHEF
 open cyberchef in chrome 
+type something in input
+UNDER FAVOURITES -> DOUBLE TAP 
+To Base64 - drag to recipe box
+To Hex - drag to recipe box
+
+copy the no's from output,
+delete recipe & input -> Paste the copied output in input,
+Put From Base64 in recipe box
+
+# HASHCAT
+ls -lh /usr/share/wordlists  
+ls -lh /usr/share/wordlist/rockyou.txt.gz  
+sudo gunzip /usr/share/wordlist/rockyou.txt.gz  
+ls -lh /usr/share/wordlist
+wc /usr/share/wordlist/rockyou.txt  
+mkdir swe
+cd swe
+echo -n "friends" | md5sum | cut -c1-32 > hash.txt
+ls
+cat hash.txt
+hashcat -m o -a o hash.txt /usr/share/wordlist/rockyou.txt --force
+error will come-if the error occurs put
+sudo apt install pocl-opencl-icd ocl-icd-libopencl1 clinfo
+hashcat -m o -a o hash.txt /usr/share/wordlist/rockyou.txt --force
+
+# ZSTEG
+It is used to identify the hidden data in the image
+Command line tool-#>we can scan only the png file
+IN LINUX: 
+zsteg filename
+convert h1.jpeg h2.png
+
+
+
+
+
+
 
 
 
